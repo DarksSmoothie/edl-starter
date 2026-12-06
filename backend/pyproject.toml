@@ -9,6 +9,8 @@ dependencies = [
     "pydantic>=2.14.0",
     "httpx2>=2.16.0",  # Required by FastAPI TestClient
     # sqlalchemy and psycopg2-binary will be added in TP 3
+    "sqlalchemy>=2.1.10",
+    "psycopg[binary]>=3.3.9",
 ]
 
 [build-system]
