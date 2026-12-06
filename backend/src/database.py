@@ -19,7 +19,7 @@ else:
         max_overflow=10,
         pool_pre_ping=True,
         connect_args={"connect_timeout": 10} # abandonne après 10 s si la base
-        ne répond pas
+        # ne répond pas
         )
 # Factory de sessions
 SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)
